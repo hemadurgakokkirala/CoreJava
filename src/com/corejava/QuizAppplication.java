@@ -23,6 +23,9 @@ public class QuizAppplication {
 
 		Quiz q1 = new Quiz(aq.subject, aq.totalQuestions, aq.timeLimit);
 		q1.display();
+		
+		System.out.println(q);
+		sc.close();
 
 	}
 
